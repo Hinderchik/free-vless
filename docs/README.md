@@ -6,8 +6,8 @@
 https://hinderchik.github.io/free-vless/docs/index.txt
 
 **Статистика:**
-- 📅 Обновлено: 2026-12-21 06:05 UTC
-- 🔗 Всего ссылок: 31
+- 📅 Обновлено: 2026-12-22 11:14 UTC
+- 🔗 Всего ссылок: 30
 - 🌍 Стран: 13
 
 ## 📊 Распределение по странам
@@ -16,7 +16,7 @@ https://hinderchik.github.io/free-vless/docs/index.txt
 |--------|------------------|
 | germany | 10 |
 | poland | 10 |
-| netherlands | 8 |
+| netherlands | 7 |
 | baltics | 3 |
 | finland | 0 |
 | sweden | 0 |
@@ -43,7 +43,7 @@ https://hinderchik.github.io/free-vless/docs/index.txt
 
 Подписка обновляется автоматически каждый день через GitHub Actions.
 
-Последнее обновление: 2026-12-21 06:05 UTC
+Последнее обновление: 2026-12-22 11:14 UTC
 
 ---
 *Сгенерировано автоматически • Источник: [vless-checker](https://github.com/tiagorrg/vless-checker)*
